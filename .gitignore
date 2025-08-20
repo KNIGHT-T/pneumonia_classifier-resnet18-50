@@ -1,4 +1,2 @@
 Trained_model-res18/*
-!Trained_model-res18/resnet18_best_model_lr0.001_epoch11_20250811_212430.pth
 Trained_model-res50/*
-!Trained_model-res50/resnet50_best_model_lr0.1_epoch6_20250811_193457.pth

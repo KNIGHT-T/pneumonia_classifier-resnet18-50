@@ -1,0 +1,2 @@
+Drag or upload chest X-ray image,Prediction Result,flag,username,timestamp
+flagged/Drag or upload chest X-ray image/cb83f0a9c1a9a99fd25d/person3_virus_15.jpeg,"{""label"": ""Pneumonia (Positive)"", ""confidences"": [{""label"": ""Pneumonia (Positive)"", ""confidence"": 0.9964314699172974}, {""label"": ""Normal (Negative)"", ""confidence"": 0.0035685300827026367}]}",,,2025-08-19 12:28:57.767093
